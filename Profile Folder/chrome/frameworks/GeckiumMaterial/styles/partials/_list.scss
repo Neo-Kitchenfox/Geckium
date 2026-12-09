@@ -11,7 +11,7 @@
 			height: 46px;
 			padding-inline: 19px;
 			font-weight: bold;
-			color: var(--secondary-color, var(--primary-color));
+			color: var(--secondary-color);
 		}
 
 		.item {
@@ -54,7 +54,7 @@
 
 			> h4 {
 				height: 32px;
-				color: var(--secondary-color, var(--primary-color));
+				color: var(--secondary-color);
 			}
 
 			> .item,

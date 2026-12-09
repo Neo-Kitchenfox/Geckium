@@ -122,7 +122,7 @@
 	}
 
 	#browser {
-		background-color: var(--browser-background-color);
+		background-color: var(--browser-background-color) !important;
 	}
 
 	&:not([personalbar="newtab"]) {

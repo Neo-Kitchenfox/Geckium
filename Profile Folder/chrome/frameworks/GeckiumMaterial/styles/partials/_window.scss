@@ -167,9 +167,5 @@ window {
 #window-content {
 	overflow: hidden;
 	flex: 1;
-	background: #fafafa;
-
-	@media (prefers-color-scheme: dark) {
-		background: #212121;
-	}
+	background: var(--page-color);
 }

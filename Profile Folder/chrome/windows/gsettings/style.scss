@@ -150,13 +150,13 @@ h4 .about-flag {
 	&.color.ripple-enabled .ripple {
 		background: color-mix(
 			in srgb,
-			var(--secondary-color, var(--primary-color)) 40%,
+			var(--secondary-color) 40%,
 			transparent
 		);
 	}
 
 	&:checked {
-		outline: 2px solid var(--secondary-color, var(--primary-color));
+		outline: 2px solid var(--secondary-color);
 		outline-offset: -2px;
 
 		&::before,
@@ -172,7 +172,7 @@ h4 .about-flag {
 				in srgb,
 				color-mix(
 					in srgb,
-					var(--secondary-color, var(--primary-color)),
+					var(--secondary-color),
 					transparent 60%
 				),
 				rgb(0, 0, 0, 20%)
@@ -316,7 +316,7 @@ h4 .about-flag {
 	}
 
 	&:checked {
-		outline: 2px solid var(--secondary-color, var(--primary-color));
+		outline: 2px solid var(--secondary-color);
 		outline-offset: 2px;
 	}
 }

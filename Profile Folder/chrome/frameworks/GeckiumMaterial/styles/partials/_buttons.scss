@@ -99,7 +99,7 @@ label {
 
 		&.text {
 			&.color:not([disabled]):active {
-				background: color-mix(in srgb, var(--secondary-color, var(--primary-color)) 40%, transparent);
+				background: color-mix(in srgb, var(--secondary-color) 40%, transparent);
 			}
 
 			&:not([disabled]):active {
@@ -128,7 +128,7 @@ label {
 	
 			&:not(.text) {
 				padding-inline: 16px;
-				background: var(--secondary-color, var(--primary-color));
+				background: var(--secondary-color);
 
 				&[class*="icon"]::before {
 					background-color: white;
@@ -156,20 +156,20 @@ label {
 				}
 
 				&[class*="icon"]::before {
-					background-color: var(--secondary-color, var(--primary-color));
+					background-color: var(--secondary-color);
 				}
 
 				&.color {
-					color: var(--secondary-color, var(--primary-color));
+					color: var(--secondary-color);
 	
 					&:not([disabled]) {
 						&:hover,
 						&:focus-visible {
-							background: color-mix(in srgb, var(--secondary-color, var(--primary-color)) 20%, transparent);
+							background: color-mix(in srgb, var(--secondary-color) 20%, transparent);
 						}
 
 						.ripple {
-							background: color-mix(in srgb, var(--secondary-color, var(--primary-color)) 40%, transparent)
+							background: color-mix(in srgb, var(--secondary-color) 40%, transparent)
 						}
 					}
 				}
@@ -227,7 +227,7 @@ label {
 		padding: 16px;
 		border-radius: 50%;
 		justify-content: center;
-		background: var(--secondary-color, var(--primary-color));
+		background: var(--secondary-color);
 		box-shadow: var(--elevation-6);
 		color: white;
 		text-transform: uppercase;

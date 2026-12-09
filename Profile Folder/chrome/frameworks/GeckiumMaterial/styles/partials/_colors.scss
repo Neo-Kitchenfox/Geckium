@@ -27,10 +27,16 @@ $colors: (
 }
 
 #window {
-	--secondary-color: var(--chosen-secondary-color);
+	--primary-color: #F8F9FA;
+	--secondary-color: AccentColor;
+	--secondary-fg: white;
+	--page-color: white;
 
 	@media (prefers-color-scheme: dark) {
-		--secondary-color: color-mix(in srgb, var(--chosen-secondary-color), #ffffff 16.7%);
+		--primary-color: black;
+		--secondary-color: color-mix(in srgb, AccentColor, white 52%);
+		--secondary-fg: black;
+		--page-color: #1B1B1B;
 	}
 }
   
@@ -54,7 +60,7 @@ $colors: (
 }
 
 .light {
-	color: white !important;
+	color: var(--secondary-color) !important;
 }
   
 #current-color {

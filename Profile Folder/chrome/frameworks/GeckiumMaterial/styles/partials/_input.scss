@@ -2,7 +2,7 @@
 	--input-padding: 16px;
 	--input-border-color: rgb(0, 0, 0, 18%);
 	--input-placeholder-color: rgb(0, 0, 0, 30%);
-	//--input-focus-color: var(--secondary-color, var(--primary-color));
+	//--input-focus-color: var(--secondary-color);
 	--helper-text-color: rgb(0, 0, 0, 60%);
 
 	@media (prefers-color-scheme: dark) {
@@ -64,7 +64,7 @@
 
 		&:focus-visible {
 			outline: none;
-			border-color: var(--secondary-color, var(--primary-color));
+			border-color: var(--secondary-color);
 			border-width: 2px;
 		}
 
@@ -80,7 +80,7 @@
 		}
 
 		&:focus-visible + .placeholder {
-			color: var(--secondary-color, var(--primary-color));
+			color: var(--secondary-color);
 		}
 	}
 
@@ -131,7 +131,7 @@
 		cursor: pointer;
 
 		&:checked {
-			border-color: var(--secondary-color, var(--primary-color));
+			border-color: var(--secondary-color);
 
 			+ .gutter {
 				scale: 2.4;
@@ -140,6 +140,9 @@
 					scale: 0.24;
 				}
 			}
+		}
+		&.abvaccent:checked {
+			border-color: white;
 		}
 
 		&:not([disabled="true"]) {
@@ -180,10 +183,13 @@
 			position: absolute;
 			height: 16px;
 			width: 16px;
-			background: var(--secondary-color, var(--primary-color));
+			background: var(--secondary-color);
 			scale: 0;
 			border-radius: 50%;
 			transition: all 150ms ease-in;
+		}
+		&.abvaccent::before {
+			background: white;
 		}
 	}
 
@@ -221,8 +227,8 @@
 		border-radius: 2px;
 
 		&:checked {
-			background: var(--secondary-color, var(--primary-color));
-			border-color: var(--secondary-color, var(--primary-color));
+			background: var(--secondary-color);
+			border-color: var(--secondary-color);
 
 			+ .gutter {
 				scale: 2.4;
@@ -267,7 +273,7 @@
 			border-color: rgba(255, 255, 255, 52%);
 
 			&:checked {
-				border-color: var(--secondary-color, var(--primary-color));
+				border-color: var(--secondary-color);
 			}
 		}
 	}
@@ -355,13 +361,13 @@
 			&:checked {
 				background: color-mix(
 					in srgb,
-					var(--secondary-color, var(--primary-color)),
+					var(--secondary-color),
 					transparent 80%
 				);
 
 				+ .gutter {
 					transform: translateX(calc(100% - 2px));
-					background: var(--secondary-color, var(--primary-color));
+					background: var(--secondary-color);
 				}
 			}
 		}

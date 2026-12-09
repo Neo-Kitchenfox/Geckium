@@ -83,7 +83,7 @@
 				background-color: rgb(230,230,230);
 
 				@media (prefers-color-scheme: dark) {
-					background-color: rgb(87,87,87);
+					background-color: rgb(75,75,75);
 				}
 			}
 		}
@@ -96,14 +96,10 @@
 
 #navigation-drawer {
 	position: relative;
-	background: white;
+	background: var(--page-color);
 	width: var(--nav-drawer-width);
 	margin-inline-start: 0px;
 	transition: margin-inline-start 250ms;
-
-	@media (prefers-color-scheme: dark) {
-		background: hsl(0, 0%, 22%);
-	}
 
 	&::after {
 		content: "";
@@ -116,7 +112,7 @@
 		z-index: 2;
 
 		@media (prefers-color-scheme: dark) {
-			background: rgb(87,87,87);
+			background: rgb(75,75,75);
 		}
 	}
 
@@ -140,11 +136,11 @@
 		.item {
 			&:not([disabled]) {
 				&[selected] {
-					background: color-mix(in srgb, var(--secondary-color, var(--primary-color)) 10%, transparent);
+					background: color-mix(in srgb, var(--secondary-color) 10%, transparent);
 				}
 
 				.ripple {
-					background: color-mix(in srgb, var(--secondary-color, var(--primary-color)) 40%, transparent)
+					background: color-mix(in srgb, var(--secondary-color) 40%, transparent)
 				}
 			}
 		}
@@ -153,7 +149,7 @@
 			.item {
 				&:not([disabled]) {
 					&:hover {
-						background: color-mix(in srgb, var(--secondary-color, var(--primary-color)) 20%, transparent);
+						background: color-mix(in srgb, var(--secondary-color) 20%, transparent);
 					}
 				}
 			}
@@ -270,10 +266,10 @@
 
 			&[selected] {
 				background: rgba(153, 153, 153, .1);
-				color: var(--secondary-color, var(--primary-color));
+				color: var(--secondary-color);
 
 				&::before {
-					background: var(--secondary-color, var(--primary-color));
+					background: var(--secondary-color);
 				}
 			}
 		}
@@ -302,7 +298,7 @@
 		flex-shrink: 0;
 
 		@media (prefers-color-scheme: dark) {
-			background-color: rgb(87,87,87);
+			background-color: rgb(75,75,75);
 		}
 	}
 }

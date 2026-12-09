@@ -46,7 +46,7 @@
 
 		&.active {
 			> div:first-of-type  {
-				background: var(--secondary-color, var(--primary-color));
+				background: var(--secondary-color);
 				color: white;
 			}
 		}

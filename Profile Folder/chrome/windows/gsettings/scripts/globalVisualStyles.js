@@ -29,11 +29,11 @@ function insertGlobalVisualStyles() {
 				for="chrome-${i}" 
 				style="background-image: url('chrome://userchrome/content/windows/gsettings/imgs/main/chrome-${i}-${platformsuffix}.png');">
 			<html:label class="wrapper" chrome="${i}">
-				<div class="year">${eras[i].year}</div>
+				<div class="year" style="color: AccentColor; background: white;">${eras[i].year}</div>
 				<div class="identifier">
 					<div class="radio-parent">
-						<html:input data-appearance="${i}" class="radio" type="radio" name="global-visual-style" id="chrome-${i}"></html:input>
-						<div class="gutter" for="checked_check"></div>
+						<html:input data-appearance="${i}" class="radio abvaccent" type="radio" name="global-visual-style" id="chrome-${i}"></html:input>
+						<div class="gutter abvaccent" for="checked_check"></div>
 						<html:label for="chrome-${i}" class="label">Chrome ${eras[i].name}</html:label>
 					</div>
 				</div>

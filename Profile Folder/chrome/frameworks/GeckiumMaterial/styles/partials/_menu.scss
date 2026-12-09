@@ -28,7 +28,7 @@
 	}
 	&[open] {
 		outline: none;  
-		border-color: var(--secondary-color, var(--primary-color));
+		border-color: var(--secondary-color);
 		border-width: 2px;
 
 		padding-left: calc(var(--input-padding) - 1px);
@@ -37,11 +37,11 @@
 			transform: scaleY(-1);
 			margin-inline-end: 11px;
 
-			background: var(--secondary-color, var(--primary-color));
+			background: var(--secondary-color);
 		}
 
 		.placeholder {
-			color: var(--secondary-color, var(--primary-color));;
+			color: var(--secondary-color);;
 			top: -9px;
 			left: -1px;
 		}
