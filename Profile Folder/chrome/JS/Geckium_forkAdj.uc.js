@@ -11,11 +11,6 @@ class gkFirefoxTempAdj {
 	static disableNova() {
 		if (gkPrefUtils.tryGet("browser.nova.enabled").bool != false) {
 			gkPrefUtils.set("browser.nova.enabled").bool(false);
-			UC_API.Notifications.show({
-				label : "Support for Nova will arrive in Geckium Beta 2.",
-				type : "geckium-notification",
-				priority: "critical"
-			})
 		}
 	}
 	static disableVertical() {

@@ -11,6 +11,12 @@
 		}
 	}
 }
+#main-menubar > menu { // Nova
+	padding: unset !important;
+	> .menu-text {
+		margin: 1px 6px 2px !important;
+	}
+}
 
 
 // Hide menu items that weren't yet introduced

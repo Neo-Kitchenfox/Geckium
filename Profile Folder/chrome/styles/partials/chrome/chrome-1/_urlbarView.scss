@@ -83,6 +83,9 @@
 			display: none !important;
 		}
 	}
+
+	// Nova
+	padding: unset !important;
 }
 
 .urlbarView {
@@ -93,6 +96,8 @@
 	box-shadow: 2px 2px 2px 0px rgba(0, 0, 0, .5);
 	padding: 0;
 	width: 100% !important;
+
+	padding-block-start: unset !important; // Nova
 }
 
 .urlbarView-row-inner {

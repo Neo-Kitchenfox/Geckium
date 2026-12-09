@@ -589,6 +589,13 @@
 	padding: 0 !important;
 	padding-inline-start: 4px !important;
 	border: 0 !important;
+	
+	outline: unset !important; // Nova
+}
+:root[is162Plus] {
+	.urlbar-input-container {
+		padding-inline-start: 1px !important; // Nova
+	}
 }
 
 #notification-popup-box {

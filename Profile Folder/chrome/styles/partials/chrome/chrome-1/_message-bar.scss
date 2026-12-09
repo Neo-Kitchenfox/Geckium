@@ -204,6 +204,12 @@ link[href*="infobar"] ~ div.container:has(
 link[href*="moz-button"] + button,
 link[href*="moz-button"] + button > .button-background[size="small"] {
 	background: unset !important;
+
+	font-size: 11pt !important; // Nova
+	font-weight: normal !important;
+	border: unset !important;
+	gap: unset !important;
+	padding: unset !important;
 }
 // FIXME: Higher priority banners should be yellow
 
