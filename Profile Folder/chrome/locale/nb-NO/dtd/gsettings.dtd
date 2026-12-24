@@ -69,7 +69,6 @@
 <!ENTITY gsettings.tabManagerDescription		'Aktiverer "pilknappen" med en liste over åpne faner i fanefeltet'>
 <!ENTITY gsettings.hideExtensionsMenuButton		"Skjul menyknapp for utvidelser">
 
-<!ENTITY gsettings.macIsGraphite					"Bruk grafitt-knapper i tittellinjen">
 <!ENTITY gsettings.macOSZoomIsFullscreen			"Bytt Zoom med Fullskjerm i macOS-tittellinjestil">
 <!ENTITY gsettings.macOSZoomIsFullscreenDisclaimer	"Dette alternativet fungerer kun på Windows og Linux">
 
