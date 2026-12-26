@@ -19,6 +19,7 @@ locale geckium ko-KR	../locale/ko-KR/
 locale geckium lt-LT	../locale/lt-LT/
 locale geckium pl-pl	../locale/pl-PL/
 locale geckium pt-BR	../locale/pt-BR/
+locale geckium pt-PT	../locale/pt-PT/
 locale geckium ro		../locale/ro/
 locale geckium ru		../locale/ru-RU/
 locale geckium tl-PH	../locale/tl-PH/
