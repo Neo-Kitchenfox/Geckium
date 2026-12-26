@@ -1,0 +1,222 @@
+<!ENTITY gsettings.disabledWizardNotice "Some options were disabled due to being launched from wizard.">
+
+<!ENTITY gsettings.welcome "Bem-vindo">
+
+<!ENTITY gsettings.design		"Desenho">
+<!ENTITY gsettings.behaviour	"Comportamento">
+<!ENTITY gsettings.pages		"Páginas">
+<!ENTITY gsettings.theme		"Tema">
+<!ENTITY gsettings.people		"Persoas">
+
+<!ENTITY gsettings.chromiumExperiments	"Experimentos do Chromium">
+<!ENTITY gsettings.developerOptions		"Opções de programador">
+
+<!ENTITY gsettings.help		"Ajuda">
+<!ENTITY gsettings.about	"Acerca">
+
+<!ENTITY gsettings.welcomeTo "Welcome to">
+
+<!ENTITY gsettings.supportTheProject "Support the project">
+
+<!ENTITY gsettings.designDescription				"Choose your preferred design, or change the way the titlebar looks and behaves">
+<!ENTITY gsettings.behaviourDescription				"Manage Geckium's branding, how themes function, and adjust other behavior in Geckium">
+<!ENTITY gsettings.pagesDescription					"Customise various pages in Geckium, including the new tab and apps pages">
+<!ENTITY gsettings.themeDescription					"Select a System Theme, Firefox Theme, or Chromium Theme to use in Geckium">
+<!ENTITY gsettings.peopleDescription				"Choose how you want the people button to look">
+<!ENTITY gsettings.chromiumExperimentsDescription	"Enable or disable scrapped options from throughout Chromium's history">
+
+<!ENTITY gsettings.automatic "Automatic">
+
+<!ENTITY gsettings.titlebar								"Barra de título">
+<!ENTITY gsettings.titlebarStyle						"Estilo da barra de título e do interfaz">
+<!ENTITY gsettings.titlebarStyleWin8NoGaps				"Windows (gapless)">
+<!ENTITY gsettings.titlebarStyleLinuxAlpha				"Linux (Alpha)">
+<!ENTITY gsettings.titlebarMode							"Modo da barra de título">
+<!ENTITY gsettings.titlebarModeDisclaimer				"Some titlebar styles will ignore this setting">
+<!ENTITY gsettings.titlebarModeSystem					"System Borders">
+<!ENTITY gsettings.titlebarModeCompact					"Compact Borders">
+<!ENTITY gsettings.titlebarInThemesIsSys				"Use system borders in compatible Chromium Themes">
+<!ENTITY gsettings.titlebarInThemesIsSysDisclaimer		"Requires system borders to be enabled or used by your titlebar style">
+<!ENTITY gsettings.nativeTitlebarButtonsSize			"Native Titlebar Buttons Size">
+<!ENTITY gsettings.nativeTitlebarButtonsSizeDescription	"Required for Native Titlebar Buttons and Tabs to be sized properly">
+<!ENTITY gsettings.customWidthInPixels					"Custom width (in pixels)">
+
+<!ENTITY gsettings.availablePresets	"Available presets">
+<!ENTITY gsettings.resetOverrides	"Reset overrides">
+
+<!ENTITY gsettings.mainInterface				"Interfaz Principal">
+<!ENTITY gsettings.overrideVisualStylePreset	"Assumir os presets de estilo visual">
+
+<!ENTITY gsettings.newTab "Novo separador">
+
+<!ENTITY gsettings.quickAccess			"Quick access">
+<!ENTITY gsettings.designToBehaviour	"Manage branding, toolbar items and theme behavior...">
+<!ENTITY gsettings.designToPages		"Manage new tab page contents...">
+<!ENTITY gsettings.designToThemes		"Change or manage themes...">
+<!ENTITY gsettings.designToExperiments	"Explore scrapped Chromium design options...">
+
+<!ENTITY gsettings.privacy			"Privacy">
+<!ENTITY gsettings.hideAccountInfo	"Ocultar a informação da conta">
+<!ENTITY gsettings.willHideInfoFrom	"This setting will hide your name and e-mail from places such as People button and New Tab page">
+
+<!ENTITY gsettings.browser						"Navegador">
+<!ENTITY gsettings.branding						"Marca">
+<!ENTITY gsettings.saveDiscardedCRX				"Guardar transferências de ficheiro CRX descartadas">
+<!ENTITY gsettings.saveDiscardedCRXDescription	"Allows you to download Chromium Themes without installing them by pressing Discard">
+<!ENTITY gsettings.toolbar						"Barra de ferramentas">
+<!ENTITY gsettings.needsRestart					"Needs restart">
+<!ENTITY gsettings.tabManager					"Gestor de separadores">
+<!ENTITY gsettings.tabManagerDescription		'Enables the "arrow button" with the list of open tabs in the tabbar'>
+<!ENTITY gsettings.hideExtensionsMenuButton		"Hide extensions menu button">
+
+<!ENTITY gsettings.macOSZoomIsFullscreen			"Replace Zoom with Full screen in macOS Titlebar Style">
+<!ENTITY gsettings.macOSZoomIsFullscreenDisclaimer	"This option only works on Windows and Linux">
+
+<!ENTITY gsettings.themes								"Temas">
+<!ENTITY gsettings.accommodateChrThemes					"Accommodate Chromium Themes to designs they were not made for">
+<!ENTITY gsettings.accommodateChrThemesDisclaimer		"This allows modern themes to be compatible with old designs, and vice-versa">
+<!ENTITY gsettings.chrThemeFallbacks					"Fallback titlebar and toolbar colors in Chromium Themes">
+<!ENTITY gsettings.chrThemeFallbacksDisclaimer			"Themes with image textures will ignore this setting">
+<!ENTITY gsettings.enabled								"Activado">
+<!ENTITY gsettings.disabled								"Desactivado">
+<!ENTITY gsettings.chrThemesMustAero					"Force all Chromium Themes to use System Borders">
+<!ENTITY gsettings.chrThemesMustAeroDisclaimer			"Requires system borders in compatible Chromium Themes to be enabled">
+<!ENTITY gsettings.forceColorizeAddressBar				"Colorize Address Bar according to custom theme">
+<!ENTITY gsettings.forceColorizeAddressBarDisclaimer	"Requires Geckium Firefox Theme mode or a compatible Chromium Theme">
+<!ENTITY gsettings.firefoxThemeOnTitlebuttons			"Apply toolbar background to titlebar buttons">
+<!ENTITY gsettings.firefoxThemeOnTitlebuttonsDisclaimer	"Some titlebar styles will ignore this setting">
+<!ENTITY gsettings.colorizeTabGlareEffect				"Colorize tab glare effect according to custom theme">
+<!ENTITY gsettings.colorizeTabGlareEffectDescription	"Colorizes the tab hover effect">
+<!ENTITY gsettings.themeNewTabFooter					"Theme new tab footer according to applied custom theme">
+
+<!ENTITY gsettings.gtkIconsInToolbarItems			"System icons in toolbar items">
+<!ENTITY gsettings.gtkIconsInToolbarItemsDisclaimer	"Requires Linux with GTK+ theme enabled">
+<!ENTITY gsettings.official							"Oficial">
+<!ENTITY gsettings.allToolbarItems					"All toolbar items">
+<!ENTITY gsettings.none								"Nenhum">
+
+<!ENTITY gsettings.websitePinningInEveryEra				"Website pinning in every era">
+<!ENTITY gsettings.websitePinningInEveryEraDescription	"Displays the pin button in every design">
+
+<!ENTITY gsettings.downloadShelf					"Barra de transferências">
+<!ENTITY gsettings.disableDownloadShelf				"Desactivar barra de transferências">
+<!ENTITY gsettings.disableDownloadShelfDescription	"This will turn on Firefox's Download button">
+
+<!ENTITY gsettings.aboutDialog	"Acerca">
+<!ENTITY gsettings.chooseAbout	"Escolher estilo de acerca">
+<!ENTITY gsettings.ask			"Perguntar">
+
+<!ENTITY gsettings.behaviourToDesign		"Switch design or manage overrides...">
+<!ENTITY gsettings.behaviourToTheme			"Apply a theme to observe behavior changes...">
+<!ENTITY gsettings.behaviourToExperiments	"Explore scrapped Chromium behavior options...">
+
+<!ENTITY gsettings.appsList			"Lista de aplicações">
+<!ENTITY gsettings.restoreDefaults	"Restaurar ao predefinido">
+<!ENTITY gsettings.restore			"Restaurar">
+<!ENTITY gsettings.favicon			"Favicon">
+<!ENTITY gsettings.icon				"Ícone">
+<!ENTITY gsettings.name				"Nome">
+<!ENTITY gsettings.addAnApp			"Adicionar uma aplicação">
+
+<!ENTITY gsettings.pagesToDesign	"Cambiar o desenho da página de "Novo separador"...">
+<!ENTITY gsettings.pagesToBehaviour	"Gerir o comportamento de temas na página...">
+<!ENTITY gsettings.pagesToTheme		"Personalizar a página de "Novo separador" com os temas...">
+
+<!ENTITY gsettings.appearance			"Aspecto">
+<!ENTITY gsettings.openChrThemesFolder	"Abrir pasta de temas do Chromium">
+<!ENTITY gsettings.refreshList			"Recarregar lista">
+<!ENTITY gsettings.filename				"Nome de ficheiro:">
+<!ENTITY gsettings.viewStorePage		"Ver página de tenda (Store)">
+<!ENTITY gsettings.search				"Pesquisar">
+
+<!ENTITY gsettings.customFirefoxThemeMode	"Modo de temas de Firefox personalizados">
+<!ENTITY gsettings.toolbarStyleFXChrome		"Estilo FXChrome">
+<!ENTITY gsettings.doNotThemeToolbars		"Não estilizar as barras">
+
+<!ENTITY gsettings.geckiumYouSource		"Fonte de cor do Geckium You">
+<!ENTITY gsettings.geckiumYouDisclaimer	"Chrome 58 não é soportado por o Geckium You">
+<!ENTITY gsettings.grey					"Cinzento">
+<!ENTITY gsettings.w3cAccentColor		"Cor de acento">
+<!ENTITY gsettings.rgb		            "RGB">
+<!ENTITY gsettings.custom				"Personalizado...">
+<!ENTITY gsettings.wincolor				"Cor de janela">
+
+<!ENTITY gsettings.filterThemesBy	"Filter themes by...">
+<!ENTITY gsettings.allThemes		"Todos os temas">
+<!ENTITY gsettings.sysThemes		"Temas do sistema">
+<!ENTITY gsettings.chrThemes		"Temas do Chromium">
+<!ENTITY gsettings.lwThemes			"Temas do Firefox">
+
+<!ENTITY gsettings.sysThemeIsFallback			"Fallback">
+<!ENTITY gsettings.sysThemeWindows				"Predefinido (Windows)">
+<!ENTITY gsettings.sysThemeClassic				"Clássico">
+<!ENTITY gsettings.sysThemeYou					"Geckium You">
+<!ENTITY gsettings.sysThemeNative				"Nativo">
+<!ENTITY gsettings.sysThemeMacOSX				"Predefinido (Mac OS X)">
+<!ENTITY gsettings.sysThemeMacOS				"Predefinido (macOS)">
+<!ENTITY gsettings.sysThemeChrOS				"Predefinido (OS)">
+<!ENTITY gsettings.getMoreMozillaFirefoxThemes	"Conseguer mais temas de Mozilla Firefox">
+<!ENTITY gsettings.getMoreGoogleChromeThemes	"Conseguer mais temas de Google Chrome">
+<!ENTITY gsettings.getMoreMicrosoftEdgeThemes	"Conseguer mais temas de Microsoft Edge">
+
+<!ENTITY gsettings.themeToDesign		"Provar os teus temas nos desenhos diferentes...">
+<!ENTITY gsettings.themeToBehaviour		"Definir quanto afeta muito dos temas de interfaz...">
+<!ENTITY gsettings.themeToExperiments	"Personalizar mais com as opções de Chromium canceladas...">
+
+<!ENTITY gsettings.peopleButton			"Botão de pessoas">
+<!ENTITY gsettings.peopleButtonStyle	"Estilo de botão de pessoas">
+<!ENTITY gsettings.avatarBesideTabs		"Avatar beside Tabs">
+<!ENTITY gsettings.titlebarButton		"Botão da barra de ferramentas">
+
+<!ENTITY gsettings.avatar					"Avatar">
+<!ENTITY gsettings.avatarSource				"Fonte do avatar">
+<!ENTITY gsettings.avatarSourceDisclaimer	"Firefox Account will only display if signed in">
+<!ENTITY gsettings.firefoxAccount			"Conta Firefox">
+<!ENTITY gsettings.selectYourAvatar			"Seleccionar o teu avatar">
+<!ENTITY gsettings.imagePath				"Diretório da imagem">
+
+<!ENTITY gsettings.force68Linux					"Forçar o botão de barra de ferramentas de pessoas do Chrome 68">
+<!ENTITY gsettings.force68LinuxDescription		"Before version 68, the titlebar button used Windows's button style">
+<!ENTITY gsettings.showChrOSPeople				"Mostrar botão de barra de ferramentas de pessoas">
+<!ENTITY gsettings.showChrOSPeopleDescription	"The People Titlebar Button was exclusive to Windows 8 Mode">
+
+<!ENTITY gsettings.flags 'Flags - also available via "about:flags"'>
+
+<!ENTITY gsettings.createYourGecko	"Create your own gecko Decor!">
+<!ENTITY gsettings.export			"Exportar">
+
+<!ENTITY gsettings.clearStartupCacheAndRestartWithWizard	"Limpar o cache de início e reiniciar com o wizard">
+<!ENTITY gsettings.restartBrowser							"Reiniciar o navegador">
+<!ENTITY gsettings.clearStartupCacheAndRestartBrowser		"Limpar o cache de início e reiniciar o navegador">
+
+<!ENTITY gsettings.usefulLinks	"Ligações úteis">
+<!ENTITY gsettings.faq			"Frequently Asked Questions">
+
+<!ENTITY gsettings.checkForUpdates			"Check for Updates">
+<!ENTITY gsettings.automaticUpdateChecker	"Automatic Update Checker">
+<!ENTITY gsettings.branch					"Branch">
+<!ENTITY gsettings.creditsTitle				"Credits">
+<!ENTITY gsettings.creditsDescription		"List of developers, contributors and testers">
+<!ENTITY gsettings.version					"Versão">
+<!ENTITY gsettings.updateChannel			"Canal de atualizações">
+<!ENTITY gsettings.basedOnVersion			"Basado em versão">
+<!ENTITY gsettings.architecture				"Arquitectura">
+<!ENTITY gsettings.profileName				"Nome de perfil">
+
+<!ENTITY gsettings.modalChromiumVisualStylePresetsTitle			"About Chromium Visual Style Presets">
+<!ENTITY gsettings.modalChromiumVisualStylePresetsDescription	"Choose from a selection of different visual styles that Chromium has had throughout the years, from Chrome 1 all the way to 58.">
+<!ENTITY gsettings.modalDesignOverridden						"Design presets are currently being overridden. Would you like to reset overrides?">
+<!ENTITY gsettings.modalEditAppOldFavicon						"Old favicon">
+<!ENTITY gsettings.modalEditAppOldIcon							"Old icon">
+<!ENTITY gsettings.modalEditAppNewIcon							"New icon">
+<!ENTITY gsettings.modalEditAppOldName							"Old name">
+<!ENTITY gsettings.modalEditAppNewName							"New name">
+<!ENTITY gsettings.modalGkBranchesTitle							"Geckium Branches">
+<!ENTITY gsettings.modalGkBranchesDescription					"The different Geckium branches are for different forks of Firefox, some change the UI too heavily meaning that we have to do some things differently.">
+<!ENTITY gsettings.modalGkBranchesCurrent						"Current Branch:">
+
+<!ENTITY gsettings.delete	"Delete">
+<!ENTITY gsettings.create	"Create">
+
+<!ENTITY gsettings.ATFTitlebuttons								"AeroThemeFox titlebar style">
+<!ENTITY gsettings.ATFBasic                                     "Usar tema básico de Windows">

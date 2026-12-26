@@ -1,0 +1,7 @@
+<!ENTITY dialog.areyousure "Estás seguro?">
+
+<!ENTITY dialog.next	"Seguinte">
+<!ENTITY dialog.finish	"Finalizar">
+<!ENTITY dialog.yes		"Sim">
+<!ENTITY dialog.cancel	"Cancelar">
+<!ENTITY dialog.ok		"OK">
